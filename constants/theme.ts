@@ -1,27 +1,40 @@
 /**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
+ * Lush Re-treat Brand Colors and Theme
+ * Based on collaborative brainstorming with studio owner
  */
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// Brand Colors
+export const BrandColors = {
+  pink: '#efb2d0',      // Representing warmth and care
+  cream: '#FFF8E7',     // Suggesting relaxation and serenity
+  green: '#34a853',     // Vibrant, forest-like tone for natural services
+  darkGreen: '#2d8e47', // Darker shade for active states
+  white: '#FFFFFF',
+  lightGray: '#F5F5F5',
+  mediumGray: '#999',
+  darkGray: '#666',
+  textDark: '#333',
+};
+
+const tintColorLight = BrandColors.green;
+const tintColorDark = BrandColors.pink;
 
 export const Colors = {
   light: {
-    text: '#11181C',
-    background: '#fff',
+    text: BrandColors.textDark,
+    background: BrandColors.cream,
     tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
+    icon: BrandColors.green,
+    tabIconDefault: BrandColors.mediumGray,
     tabIconSelected: tintColorLight,
   },
   dark: {
-    text: '#ECEDEE',
+    text: BrandColors.cream,
     background: '#151718',
     tint: tintColorDark,
-    icon: '#9BA1A6',
+    icon: BrandColors.pink,
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
   },
